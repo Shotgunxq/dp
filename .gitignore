@@ -29,7 +29,6 @@ latex/*.glg
 latex/*.ist
 latex/*.xdv
 # the built PDF is kept out too (it is rebuilt from the .tex files); remove this line to commit it
-latex/thesis.pdf
 
 # ---------------------------------------------------------------- benchmark: build output, downloaded tools
 legacy-test-benchmark/**/target/
